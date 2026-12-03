@@ -172901,7 +172901,7 @@ Card(
   ],
   Rules: [
     CDA_Color(Devoid),
-    SpellActions(Modal_ChooseOneOrBoth([
+    SpellActions(Modal_ChooseOneOrMore([
       Targeted(
         [
           TargetSpellOrTargetPermanent(
@@ -223440,7 +223440,7 @@ Card(
     FromStack(ThisSpellEffect([
       CantBeCopied,
     ])),
-    SpellActions(Modal_ChooseOneOrBoth([
+    SpellActions(Modal_ChooseOneOrMore([
       Targeted(
         [
           TargetSpell(And([
@@ -321968,7 +321968,7 @@ Card(
   ],
   Rules: [
     CastEffect(AdditionalCastingCost(SacrificeAPermanent(IsCardtype(Creature)))),
-    SpellActions(Modal_ChooseOneOrBoth([
+    SpellActions(Modal_ChooseOneOrMore([
       Targeted(
         [
           TargetGraveyardCard(And([

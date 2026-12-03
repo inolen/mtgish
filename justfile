@@ -167,6 +167,23 @@ parser_generate_mtgish: plurals_generate parser_compile
     --print-mtgish \
   > {{BASE_DIR}}/data/mtgish.lines.ron
 
+[group('parsing')]
+[doc("Generates mtgish.english.json, each card's rules and modes as English. Only run if parser_check_grammar is clean")]
+parser_generate_rules_text: plurals_generate parser_compile
+  #!/usr/bin/env bash
+  {{TEMP_DIR}}/go_mtg_parser \
+    --ignore-list-file {{BASE_DIR}}/grammars/ignore.json5 \
+    --short-names-file {{BASE_DIR}}/grammars/short_names.json5 \
+    --find-replace-file {{BASE_DIR}}/grammars/find_replace.json5 \
+    --english-grammar-files {{BASE_DIR}}/grammars/english_grammar*.json5 \
+    --mtgish-grammar-files {{BASE_DIR}}/grammars/mtgish_grammar*.json5 \
+    --mtgjson-files {{BASE_DIR}}/data/oracle.json \
+                    {{BASE_DIR}}/data/dungeons.json \
+                    {{BASE_DIR}}/data/tokens.json \
+                    {{BASE_DIR}}/data/additional_cards.json \
+    --print-rules-text \
+  > {{BASE_DIR}}/data/mtgish.english.json
+
 # ---------------------------------
 # Convert mtgish.ron to mtgish.json
 # ---------------------------------

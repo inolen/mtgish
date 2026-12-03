@@ -26,7 +26,7 @@ Usage:
 
     [--stop-after-first-failure | --continue-after-failures]
     [--print-preprocess |
-     --print-english | --print-mtgish |
+     --print-english | --print-mtgish | --print-rules-text |
      --print-json5 | --print-typescript]
     [--stop-after-preprocess
     --stop-after-english
@@ -91,6 +91,7 @@ func readArguments() {
     if (arg == "--print-preprocess")            { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "preprocess") ; continue }
     if (arg == "--print-english")               { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "english")    ; continue }
     if (arg == "--print-mtgish")                { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "mtgish")     ; continue }
+    if (arg == "--print-rules-text")            { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "rules_text") ; continue }
     // if (arg == "--print-json5")                 { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "json5")      ; continue }
     // if (arg == "--print-typescript")            { current_state = ""  ; Config_PrintOutput = append(Config_PrintOutput, "typescript") ; continue }
 
@@ -413,11 +414,24 @@ func GetBreadcrumb(breadcrumbs []Breadcrumb, matchTemplate string, matchIndex in
 // It creates a result parse tree. MatchReference is the treeNumber, and MatchIndex is the row.
 // The subtree is contained in a number of Breadcrumbs
 
-func EvalMatch(templatesAndResults TemplatesAndResults, breadcrumb Breadcrumb, outsideVariables map[string]string, globalVariables map[string]string) string {
+// [Start, End) of the text a match's output is in
+type Span struct {
+  Start int
+  End   int
+}
+
+// Where a match's output landed, without the spaces at its ends
+type Written struct {
+  Span
+  Match Breadcrumb
+}
+
+// The match's output, and where each match's in it landed (parents before children)
+func EvalMatch(templatesAndResults TemplatesAndResults, breadcrumb Breadcrumb, outsideVariables map[string]string, globalVariables map[string]string) (string, []Written) {
   matchReference := breadcrumb.MatchReference
   matchIndex     := breadcrumb.MatchIndex
 
-  if matchReference == "" { return "" }
+  if matchReference == "" { return "", nil }
 
   resultString := templatesAndResults[matchReference].ResultStrings[matchIndex]
 
@@ -428,6 +442,7 @@ func EvalMatch(templatesAndResults TemplatesAndResults, breadcrumb Breadcrumb, o
   extractedTemplates := templatesAndResults[matchReference].TemplateVariables[matchIndex]
 
   variables := make(map[string]string)
+  written   := make(map[string][]Written)
 
   for variableName, variableValue := range(globalVariables) {
     variables[variableName] = variableValue
@@ -468,15 +483,29 @@ func EvalMatch(templatesAndResults TemplatesAndResults, breadcrumb Breadcrumb, o
       continue
     }
     // fmt.Printf("Found breadcrumb for '%s[%d]': %v\n", templateMatchTemplate, templateMatchIndex, sub_breadcrumb)
-    variables[rootTemplate] = EvalMatch(templatesAndResults, sub_breadcrumb, templateVariables, globalVariables)
+    variables[rootTemplate], written[rootTemplate] = EvalMatch(templatesAndResults, sub_breadcrumb, templateVariables, globalVariables)
   }
 
-  for name, value := range(variables) {
-    variableName := fmt.Sprintf("{{%s}}", name)
-    resultString = strings.ReplaceAll(resultString, variableName, value)
+  var result strings.Builder
+  all := []Written{ { Match: breadcrumb } }
+  last := 0
+  for _, at := range(templateFinder.FindAllStringSubmatchIndex(resultString, -1)) {
+    name := resultString[at[2]:at[3]]
+    value, ok := variables[name]
+    if !ok { continue }
+    result.WriteString(resultString[last:at[0]])
+    offset := result.Len()
+    result.WriteString(value)
+    for _, w := range(written[name]) {
+      all = append(all, Written{ Span{ w.Start + offset, w.End + offset }, w.Match })
+    }
+    last = at[1]
   }
+  result.WriteString(resultString[last:])
 
-  return resultString
+  text := result.String()
+  all[0].Span = trimSpaces(text, Span{ 0, len(text) })
+  return text, all
 }
 
 // ------------------------------------------------------------------------- //
@@ -742,7 +771,7 @@ func ParseCard(englishGrammar TemplatesAndResults, englishGrammarTree TokenReTri
     return cardInfo, err }
 
   // Generate Mtgish
-  mtgishText := EvalMatch(englishGrammar, englishBreadcrumbs, map[string]string{}, map[string]string{"~": fmt.Sprintf("%#v", jsonEntry.Name) })
+  mtgishText, written := EvalMatch(englishGrammar, englishBreadcrumbs, map[string]string{}, map[string]string{"~": fmt.Sprintf("%#v", jsonEntry.Name) })
   cardInfo.MtgishText = mtgishText
 
   // Parse Mtgish
@@ -757,11 +786,15 @@ func ParseCard(englishGrammar TemplatesAndResults, englishGrammarTree TokenReTri
 
   cardInfo.MtgishBreadcrumbs = mtgishBreadcrumbs
 
+  if (Contains(Config_PrintOutput, "rules_text")) {
+    fmt.Print(RulesTextLine(jsonEntry.Name, RulesText(cardInfo, written)))
+    return cardInfo, err }
+
   if (Contains(Config_PrintOutput, "mtgish")) {
     return cardInfo, err }
 
   // Generate json5
-  jsonText := EvalMatch(mtgishGrammar, mtgishBreadcrumbs, map[string]string{}, map[string]string{})
+  jsonText, _ := EvalMatch(mtgishGrammar, mtgishBreadcrumbs, map[string]string{}, map[string]string{})
   // if (Contains(Config_PrintOutput, "typescript")) {
   //   fmt.Printf("test.set(%#v, %s)\n", jsonEntry.Name, jsonText) }
   // if (Contains(Config_PrintOutput, "json5")) {

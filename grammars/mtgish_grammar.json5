@@ -274,7 +274,7 @@
     "IsNonLandType({{SWAMP}})": ""
   },
   "{{BASIC_LIBRARY_EFFECT}}": {
-    "AddAbility([Plot(ItsManaCost)])": "",
+    "AddAbility([{{RULE[Plot]}}])": "",
     "AddSupertype(Basic)": ""
   },
   "{{BASIC_MANA_VALUE_FILTER}}": {
@@ -1756,8 +1756,8 @@
     "{{_CARD_EFFECT[PutCounters]}}": "",
 
     "AdjustPT({{PTMod}})": "",
-    "AddAbility([Flash])": "",
-    "AddAbility([Madness(ItsManaCost)])": "",
+    "AddAbility([{{RULE[Flash]}}])": "",
+    "AddAbility([{{RULE[Madness]}}])": "",
     "AddCardtype(Artifact)": "",
     "AddColor(TheChosenColor)": "",
     "AddCreatureType({{ZOMBIE}})": "",
@@ -2184,7 +2184,7 @@
     "CopyEffects([AddAbility([{{RULE}}]), AddAbility([{{RULE}}])])": "",
     "CopyEffects([AddAbility([{{RULE}}]), AddAbilityVariable(ThisAbility)])": "",
     "CopyEffects([AddAbility([{{RULE}}])])": "",
-    "CopyEffects([AddAbilityIfItDoesntHaveAbility(VanishingEnters({{DIGITS}}), AnyVanishing)])": "",
+    "CopyEffects([AddAbilityIfItDoesntHaveAbility({{RULE[VanishingEnters]}}, AnyVanishing)])": "",
     "CopyEffects([AddAbilityVariable(ThisAbility), AddAbility([{{RULE}}])])": "",
     "CopyEffects([AddAbilityVariable(ThisAbility)])": "",
     "CopyEffects([AddArtifactTypes([Vehicle]), AddCardtypes([Artifact])])": "",
@@ -3132,7 +3132,7 @@
     "JobSelect": "",
     "JumpStart": "",
     "Kicker({{COST}})": "",
-    "KickerForSpellAbility({{COST}}, SplitSecond)": "",
+    "KickerForSpellAbility({{COST}}, {{RULE[SplitSecond]}})": "",
     "KickerX({{MANACOSTX}})": "",
     "KickerXWithModifiers({{MANACOSTX}}, SpendOnlyColoredManaOnXAndAtMostOneManaOfEachColor)": "",
     "KickerXWithModifiers({{MANACOSTX}}, XCantBeZero)": "",
@@ -5182,6 +5182,105 @@
     "[PutCounters([NumberCountersOfTypeOnPermanent({{NUMBER}}, {{COUNTER_TYPE}}, {{PERMANENT}})])]": "",
     "[RemoveCounters([AllCountersOfTypeFromPermanent({{COUNTER_TYPE}}, {{PERMANENT}})])]": ""
   },
+  "{{RULE[ActivatedAbilityEffect]}}": {
+    "ActivatedAbilityEffect({{ACTIVATED_ABILITIES}}, {{ACTIVATED_ABILITY_EFFECT}})": ""
+  },
+  "{{RULE[ActivatedWithModifiers]}}": {
+    "ActivatedWithModifiers({{COST}}, {{TOP_LEVEL_ACTIONS}}, {{ACTIVATE_MODIFIERS}})": ""
+  },
+  "{{RULE[Activated]}}": {
+    "Activated({{COST}}, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[AsPermanentEnters]}}": {
+    "AsPermanentEnters({{PERMANENT}}, {{REPLACEMENT_ACTIONS[WouldEnter]}})": ""
+  },
+  "{{RULE[CountsAsACardWithNameForSpellsNamed]}}": {
+    "CountsAsACardWithNameForSpellsNamed({{QUOTED_NAMED_CARD}}, {{QUOTED_NAMED_CARD}})": ""
+  },
+  "{{RULE[EachPermanentLayerEffect]}}": {
+    "EachPermanentLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}})": ""
+  },
+  "{{RULE[EachPlayerEffect]}}": {
+    "EachPlayerEffect({{PLAYERS}}, {{PLAYER_EFFECT_LIST}})": ""
+  },
+  "{{RULE[Flash]}}": {
+    "Flash": ""
+  },
+  "{{RULE[Flashback]}}": {
+    "Flashback({{COST}})": ""
+  },
+  "{{RULE[Flying]}}": {
+    "Flying": ""
+  },
+  "{{RULE[Haste]}}": {
+    "Haste": ""
+  },
+  "{{RULE[Hexproof]}}": {
+    "Hexproof": ""
+  },
+  "{{RULE[Madness]}}": {
+    "Madness(ItsManaCost)": ""
+  },
+  "{{RULE[MaxSpeed]}}": {
+    "MaxSpeed({{ACTIVATED}})": ""
+  },
+  "{{RULE[MaxSpeed][V2]}}": {
+    "MaxSpeed({{STATIC_EFFECT}})": ""
+  },
+  "{{RULE[Mobilize]}}": {
+    "Mobilize({{NUMBER}})": ""
+  },
+  "{{RULE[PlayerEffect]}}": {
+    "PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}})": ""
+  },
+  "{{RULE[Plot]}}": {
+    "Plot(ItsManaCost)": ""
+  },
+  "{{RULE[Prowess]}}": {
+    "Prowess": ""
+  },
+  "{{RULE[ReplaceWouldEnter]}}": {
+    "ReplaceWouldEnter({{REPLACABLE_EVENT[WouldEnter]}}, {{REPLACEMENT_ACTIONS[WouldEnter]}})": ""
+  },
+  "{{RULE[ReplaceWouldLearn]}}": {
+    "ReplaceWouldLearn({{REPLACABLE_EVENT[WouldLearn]}}, {{REPLACEMENT_ACTIONS[WouldLearn]}})": ""
+  },
+  "{{RULE[ReplaceWouldLeaveTheBattlefield]}}": {
+    "ReplaceWouldLeaveTheBattlefield(PermanentWouldLeaveTheBattlefield(ThisPermanent), [ExileItInstead])": ""
+  },
+  "{{RULE[SplitSecond]}}": {
+    "SplitSecond": ""
+  },
+  "{{RULE[ThisSpellEffect]}}": {
+    "ThisSpellEffect({{SPELL_EFFECT_LIST}})": ""
+  },
+  "{{RULE[TriggerA]}}": {
+    "TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerI]}}": {
+    "TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerI][InCommandZone]}}": {
+    "TriggerI({{TRIGGER}}, ThisCardIsInTheCommandZone, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerI][InCommandZoneOrOnBattlefield]}}": {
+    "TriggerI({{TRIGGER}}, ThisCardIsInTheCommandZoneOrOnTheBattlefield, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerI][InExileOrOnBattlefield]}}": {
+    "TriggerI({{TRIGGER}}, ThisCardIsInExileOrOnTheBattlefield, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerI][InGraveyardOrOnBattlefield]}}": {
+    "TriggerI({{TRIGGER}}, Or([ThisCardIsInYourGraveyard, ThisCardIsOnTheBattlefield]), {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[TriggerOnceEachTurn]}}": {
+    "TriggerOnceEachTurn({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}})": ""
+  },
+  "{{RULE[VanishingEnters]}}": {
+    "VanishingEnters({{DIGITS}})": ""
+  },
+  "{{RULE[BasicGameEffect]}}": {
+    "{{BASIC_GAME_EFFECT}}": ""
+  },
   "{{RULES}}": {
     "[{{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}]": "",
     "[{{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}, {{RULE}}]": "",
@@ -5228,31 +5327,31 @@
     "EachCardInPlayersHandEffect({{CARDS}}, {{PLAYER}}, {{HAND_EFFECT_LIST}})": "",
     "EachPermanentAndSpellEffect({{PERMANENT_AND_SPELL_FILTER}}, {{PERMANENT_AND_SPELL_EFFECT}})": "",
     "EachPermanentStickyLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}}, {{EXPIRATION}})": "",
-    "FromCommandZone(Activated({{COST}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromCommandZoneOrBattlefield(PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromExile(PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromExileIf({{CONDITION}}, PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromGraveyard(CountsAsACardWithNameForSpellsNamed({{QUOTED_NAMED_CARD}}, {{QUOTED_NAMED_CARD}}))": "",
-    "FromGraveyard(EachPermanentLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}}))": "",
-    "FromGraveyard(MaxSpeed({{ACTIVATED}}))": "",
-    "FromGraveyard(MaxSpeed({{STATIC_EFFECT}}))": "",
-    "FromGraveyard(PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromGraveyard(ReplaceWouldEnter({{REPLACABLE_EVENT[WouldEnter]}}, {{REPLACEMENT_ACTIONS[WouldEnter]}}))": "",
-    "FromGraveyard(ReplaceWouldLearn({{REPLACABLE_EVENT[WouldLearn]}}, {{REPLACEMENT_ACTIONS[WouldLearn]}}))": "",
-    "FromGraveyardIf({{CONDITION}}, EachPermanentLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}}))": "",
-    "FromGraveyardIf({{CONDITION}}, Flashback({{COST}}))": "",
-    "FromGraveyardIf({{CONDITION}}, PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromStack(ActivatedWithModifiers({{COST}}, {{TOP_LEVEL_ACTIONS}}, {{ACTIVATE_MODIFIERS}}))": "",
-    "FromStack(EachPermanentLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}}))": "",
-    "FromStack(EachPlayerEffect({{PLAYERS}}, {{PLAYER_EFFECT_LIST}}))": "",
-    "FromStack(ThisSpellEffect({{SPELL_EFFECT_LIST}}))": "",
-    "FromStackIf({{CONDITION}}, ThisSpellEffect({{SPELL_EFFECT_LIST}}))": "",
-    "If({{CONDITION}}, [ActivatedAbilityEffect({{ACTIVATED_ABILITIES}}, {{ACTIVATED_ABILITY_EFFECT}})])": "",
-    "If({{CONDITION}}, [AsPermanentEnters({{PERMANENT}}, {{REPLACEMENT_ACTIONS[WouldEnter]}})])": "",
-    "If({{CONDITION}}, [{{BASIC_GAME_EFFECT}}])": "",
+    "FromCommandZone({{RULE[Activated]}})": "",
+    "FromCommandZoneOrBattlefield({{RULE[PlayerEffect]}})": "",
+    "FromExile({{RULE[PlayerEffect]}})": "",
+    "FromExileIf({{CONDITION}}, {{RULE[PlayerEffect]}})": "",
+    "FromGraveyard({{RULE[CountsAsACardWithNameForSpellsNamed]}})": "",
+    "FromGraveyard({{RULE[EachPermanentLayerEffect]}})": "",
+    "FromGraveyard({{RULE[MaxSpeed]}})": "",
+    "FromGraveyard({{RULE[MaxSpeed][V2]}})": "",
+    "FromGraveyard({{RULE[PlayerEffect]}})": "",
+    "FromGraveyard({{RULE[ReplaceWouldEnter]}})": "",
+    "FromGraveyard({{RULE[ReplaceWouldLearn]}})": "",
+    "FromGraveyardIf({{CONDITION}}, {{RULE[EachPermanentLayerEffect]}})": "",
+    "FromGraveyardIf({{CONDITION}}, {{RULE[Flashback]}})": "",
+    "FromGraveyardIf({{CONDITION}}, {{RULE[PlayerEffect]}})": "",
+    "FromStack({{RULE[ActivatedWithModifiers]}})": "",
+    "FromStack({{RULE[EachPermanentLayerEffect]}})": "",
+    "FromStack({{RULE[EachPlayerEffect]}})": "",
+    "FromStack({{RULE[ThisSpellEffect]}})": "",
+    "FromStackIf({{CONDITION}}, {{RULE[ThisSpellEffect]}})": "",
+    "If({{CONDITION}}, [{{RULE[ActivatedAbilityEffect]}}])": "",
+    "If({{CONDITION}}, [{{RULE[AsPermanentEnters]}}])": "",
+    "If({{CONDITION}}, [{{RULE[BasicGameEffect]}}])": "",
     "If({{CONDITION}}, [{{STATIC_EFFECT}}, {{STATIC_EFFECT}}])": "",
     "If({{CONDITION}}, [{{STATIC_EFFECT}}])": "",
-    "AnchorWord({{VOTE_OPTION}}, {{BASIC_GAME_EFFECT}})": "",
+    "AnchorWord({{VOTE_OPTION}}, {{RULE[BasicGameEffect]}})": "",
     "AnchorWord({{VOTE_OPTION}}, {{STATIC_EFFECT}})": "",
     "IfElse({{CONDITION}}, [{{STATIC_EFFECT}}], [{{STATIC_EFFECT}}, {{STATIC_EFFECT}}])": "",
     "IfElse({{CONDITION}}, [{{STATIC_EFFECT}}], [{{STATIC_EFFECT}}])": "",
@@ -5547,19 +5646,15 @@
     "[{{SPELL_EFFECT}}]": ""
   },
   "{{SPELL_EFFECT}}": {
-    "AddAbility([Flying])": "",
-    "AddAbility([Haste, TriggerA(AtTheBeginningOfAPlayersEndStep(AnyPlayer), ActionList([SacrificePermanent(ThisPermanent)]))])": "",
-    "AddAbility([Haste])": "",
-    "AddAbility([Mobilize({{NUMBER}})])": "",
-    "AddAbility([Prowess])": "",
-    "AddAbility([ReplaceWouldLeaveTheBattlefield(PermanentWouldLeaveTheBattlefield(ThisPermanent), [ExileItInstead])])": "",
-    "AddAbility([TriggerA(WhenAPermanentDies(SinglePermanent(ThisPermanent)), {{TOP_LEVEL_ACTIONS}})])": "",
-    "AddAbility([TriggerA(WhenAPermanentBecomesTheTargetOfASpellOrAbility(SinglePermanent(ThisPermanent), ControlledByAPlayer(Opponent)), {{TOP_LEVEL_ACTIONS}})])": "",
-    "AddAbility([TriggerA(WhenAPermanentEntersTheBattlefield(SinglePermanent(ThisPermanent)), {{TOP_LEVEL_ACTIONS}})])": "",
-    "AddAbility([TriggerA(WhenAPermanentIsPutIntoAPlayersGraveyard(SinglePermanent(ThisPermanent), AnyPlayer), {{TOP_LEVEL_ACTIONS}})])": "",
-    "AddAbility([TriggerA(WhenAPermanentLeavesTheBattlefield(SinglePermanent(ThisPermanent)), {{TOP_LEVEL_ACTIONS}})])": "",
-    "AddAbilityUntil(Haste, UntilEndOfTurn)": "",
-    "AddAbilityUntil(Hexproof, UntilPlayersNextTurn(You))": "",
+    "AddAbility([{{RULE[Flying]}}])": "",
+    "AddAbility([{{RULE[Haste]}}, {{RULE[TriggerA]}}])": "",
+    "AddAbility([{{RULE[Haste]}}])": "",
+    "AddAbility([{{RULE[Mobilize]}}])": "",
+    "AddAbility([{{RULE[Prowess]}}])": "",
+    "AddAbility([{{RULE[ReplaceWouldLeaveTheBattlefield]}}])": "",
+    "AddAbility([{{RULE[TriggerA]}}])": "",
+    "AddAbilityUntil({{RULE[Haste]}}, UntilEndOfTurn)": "",
+    "AddAbilityUntil({{RULE[Hexproof]}}, UntilPlayersNextTurn(You))": "",
     "AddCardtype(Artifact)": "",
     "AddCardtype(Enchantment)": "",
     "AddColor(SimpleColorList([{{SIMPLE_COLOR}}]))": "",
@@ -5607,9 +5702,8 @@
     "Freerunning({{MANACOST}})": "",
     "HasAllCreatureTypes": "",
     "If(CastByAPlayer(Opponent), IncreaseManaCost({{MANACOST}}))": "",
-    "IfPermanentSpell([AddAbility([Haste]), AddAbility([TriggerA(AtTheBeginningOfAPlayersEndStep(AnyPlayer), {{TOP_LEVEL_ACTIONS}})])])": "",
-    "IfPermanentSpell([AddAbility([Haste]), AddAbility([TriggerA(AtTheBeginningOfAPlayersEndStep(SinglePlayer(You)), {{TOP_LEVEL_ACTIONS}})])])": "",
-    "IfPermanentSpell([AddAbility([Haste])])": "",
+    "IfPermanentSpell([AddAbility([{{RULE[Haste]}}]), AddAbility([{{RULE[TriggerA]}}])])": "",
+    "IfPermanentSpell([AddAbility([{{RULE[Haste]}}])])": "",
     "Improvise": "",
     "IncreaseManaCost({{MANACOST}})": "",
     "IncreaseManaCostForEach({{MANACOST}}, {{NUMBER}})": "",
@@ -5691,7 +5785,7 @@
     "EachPermanentLayerEffect({{PERMANENTS}}, {{STATIC_LAYER_EFFECT_LIST}})": "",
     "EachPermanentRuleEffect({{PERMANENTS}}, {{PERMANENT_RULE_LIST}})": "",
     "EachPlayerEffect({{PLAYERS}}, {{PLAYER_EFFECT_LIST}})": "",
-    "FromTopOfLibrary_Digital([PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}})])": "",
+    "FromTopOfLibrary_Digital([{{RULE[PlayerEffect]}}])": "",
     "PermanentLayerEffect({{PERMANENT}}, {{STATIC_LAYER_EFFECT_LIST}})": "",
     "PermanentRuleEffect({{PERMANENT}}, {{PERMANENT_RULE_LIST}})": "",
     "PlayerEffect({{PLAYER}}, {{PLAYER_EFFECT_LIST}})": "",
@@ -5951,6 +6045,9 @@
     "UptoOneTargetPlayerOrPermanent({{PLAYERS}}, {{PERMANENTS}})": "",
     "UptoOneTargetSpell({{SPELLS}})": ""
   },
+  "{{PAW_MODE}}": {
+    "PawMode({{DIGITS}}, {{TOP_LEVEL_ACTIONS}})": ""
+  },
   "{{TOP_LEVEL_ACTIONS_LIST}}": {
     "[{{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}]": "",
     "[{{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}}]": "",
@@ -5993,7 +6090,7 @@
     "Modal_ChooseTwo_DifferentTargets({{TOP_LEVEL_ACTIONS_LIST}})": "",
     "Modal_ChooseTwo_Entwine({{COST}}, {{TOP_LEVEL_ACTIONS_LIST}})": "",
     "Modal_ChooseUptoNumber({{NUMBER}}, {{TOP_LEVEL_ACTIONS_LIST}})": "",
-    "Modal_ChooseUptoNumberPawsMayChooseSameModeMoreThanOnce({{NUMBER}}, [PawMode({{DIGITS}}, {{TOP_LEVEL_ACTIONS}}), PawMode({{DIGITS}}, {{TOP_LEVEL_ACTIONS}}), PawMode({{DIGITS}}, {{TOP_LEVEL_ACTIONS}})])": "",
+    "Modal_ChooseUptoNumberPawsMayChooseSameModeMoreThanOnce({{NUMBER}}, [{{PAW_MODE}}, {{PAW_MODE}}, {{PAW_MODE}}])": "",
     "Modal_ChooseUptoOne({{TOP_LEVEL_ACTIONS_LIST}})": "",
     "Modal_IfElse({{CONDITION}}, {{TOP_LEVEL_ACTIONS}}, {{TOP_LEVEL_ACTIONS}})": "",
     "Modal_MayChooseTwo_DifferentTargets({{TOP_LEVEL_ACTIONS_LIST}})": "",
@@ -6028,25 +6125,25 @@
     //"If({{CONDITION}}, [TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}})])": "",
     //"If({{CONDITION}}, [TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}})])": "",
     //"If({{CONDITION}}, [TriggerOnceEachTurn({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}})])": "",
-    "AnchorWord({{VOTE_OPTION}}, TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "AnchorWord({{VOTE_OPTION}}, TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "AnchorWord({{VOTE_OPTION}}, TriggerOnceEachTurn({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
+    "AnchorWord({{VOTE_OPTION}}, {{RULE[TriggerA]}})": "",
+    "AnchorWord({{VOTE_OPTION}}, {{RULE[TriggerI]}})": "",
+    "AnchorWord({{VOTE_OPTION}}, {{RULE[TriggerOnceEachTurn]}})": "",
 
 
-    "FromAnyZone(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromAnyZone(TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromCommandZone(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromCommandZone(TriggerI({{TRIGGER}}, ThisCardIsInTheCommandZone, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromCommandZoneOrBattlefield(TriggerI({{TRIGGER}}, ThisCardIsInTheCommandZoneOrOnTheBattlefield, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromExile(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromExile(TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromExileOrBattlefield(TriggerI({{TRIGGER}}, ThisCardIsInExileOrOnTheBattlefield, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromGraveyard(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromGraveyard(TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromGraveyardOrBattlefield(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromGraveyardOrBattlefield(TriggerI({{TRIGGER}}, Or([ThisCardIsInYourGraveyard, ThisCardIsOnTheBattlefield]), {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromStack(TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}}))": "",
-    "FromStack(TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}}))": "",
+    "FromAnyZone({{RULE[TriggerA]}})": "",
+    "FromAnyZone({{RULE[TriggerI]}})": "",
+    "FromCommandZone({{RULE[TriggerA]}})": "",
+    "FromCommandZone({{RULE[TriggerI][InCommandZone]}})": "",
+    "FromCommandZoneOrBattlefield({{RULE[TriggerI][InCommandZoneOrOnBattlefield]}})": "",
+    "FromExile({{RULE[TriggerA]}})": "",
+    "FromExile({{RULE[TriggerI]}})": "",
+    "FromExileOrBattlefield({{RULE[TriggerI][InExileOrOnBattlefield]}})": "",
+    "FromGraveyard({{RULE[TriggerA]}})": "",
+    "FromGraveyard({{RULE[TriggerI]}})": "",
+    "FromGraveyardOrBattlefield({{RULE[TriggerA]}})": "",
+    "FromGraveyardOrBattlefield({{RULE[TriggerI][InGraveyardOrOnBattlefield]}})": "",
+    "FromStack({{RULE[TriggerA]}})": "",
+    "FromStack({{RULE[TriggerI]}})": "",
     "TriggerI_Covercast({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}})": "",
     "TriggerA({{TRIGGER}}, {{TOP_LEVEL_ACTIONS}})": "",
     "TriggerI({{TRIGGER}}, {{CONDITION}}, {{TOP_LEVEL_ACTIONS}})": "",
