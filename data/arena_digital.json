@@ -281,7 +281,7 @@
     "layout": "normal",
     "type_line": "Creature — Human Rogue",
     "mana_cost": "{1}{G}",
-    "oracle_text": "This creature can't be blocked by creatures with power 2 or less.\nWhen this creature enters, creatures you control perpetually gain \"When this creature dies, you may shuffle it into its owner's library if it's in your graveyard. If you do, investigate.\"",
+    "oracle_text": "This creature can't be blocked by creatures with power 2 or less.\nWhen this creature enters, creatures you control perpetually gain \"When this creature dies, you may shuffle it into its owner's library if it's in your graveyard. If you do, investigate.\" (Create a colorless Clue artifact token with \"{2}, Sacrifice this artifact: Draw a card.\")",
     "power": "2",
     "toughness": "2"
   },
@@ -366,7 +366,7 @@
     "layout": "normal",
     "type_line": "Creature — Goblin Artificer",
     "mana_cost": "{R}",
-    "oracle_text": "Modified creatures you control have menace.\nWhen this creature enters, you may discard a card. If you do, seek a card with mana value equal to that card's mana value.",
+    "oracle_text": "Modified creatures you control have menace. (Equipment, Auras you control, and counters are modifications.)\nWhen this creature enters, you may discard a card. If you do, seek a card with mana value equal to that card's mana value. (To seek a card, put one at random from your library into your hand.)",
     "power": "1",
     "toughness": "2"
   },
@@ -646,7 +646,7 @@
     "layout": "normal",
     "type_line": "Sorcery",
     "mana_cost": "{2}{U}",
-    "oracle_text": "If you have no land cards in your hand, seek a land card and a nonland card. Otherwise, seek two nonland cards."
+    "oracle_text": "If you have no land cards in your hand, seek a land card and a nonland card. Otherwise, seek two nonland cards. (To seek a card, put one at random from your library into your hand.)"
   },
   "Bramblearmor Brawler": {
     "name": "Bramblearmor Brawler",
@@ -692,7 +692,7 @@
     "layout": "normal",
     "type_line": "Instant",
     "mana_cost": "{W}{U}",
-    "oracle_text": "Exile target nonartifact creature you control. It perpetually gains \"This creature enters with an additional shield counter on it.\" Then return that card to the battlefield under its owner's control."
+    "oracle_text": "Exile target nonartifact creature you control. It perpetually gains \"This creature enters with an additional shield counter on it.\" Then return that card to the battlefield under its owner's control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)"
   },
   "Brood Astronomer": {
     "name": "Brood Astronomer",
@@ -1334,7 +1334,7 @@
     "layout": "normal",
     "type_line": "Creature — Octopus Wizard",
     "mana_cost": "{W}{U}{B}",
-    "oracle_text": "When this creature enters, it connives.\nWhenever you discard one or more cards, seek a card that shares a card type with one of the discarded cards. This ability triggers only once each turn.",
+    "oracle_text": "When this creature enters, it connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)\nWhenever you discard one or more cards, seek a card that shares a card type with one of the discarded cards. This ability triggers only once each turn.",
     "power": "2",
     "toughness": "3"
   },
@@ -1472,7 +1472,7 @@
     "layout": "normal",
     "type_line": "Creature — Crocodile",
     "mana_cost": "{B}{R}{G}",
-    "oracle_text": "Whenever you sacrifice this creature or another creature, it perpetually gains \"{2}, Exile this card from your graveyard: Create an X/X green Ooze creature token, where X is this card's power. Activate only as a sorcery.\"\nBlitz {B}{R}{G}",
+    "oracle_text": "Whenever you sacrifice this creature or another creature, it perpetually gains \"{2}, Exile this card from your graveyard: Create an X/X green Ooze creature token, where X is this card's power. Activate only as a sorcery.\"\nBlitz {B}{R}{G} (If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.)",
     "power": "4",
     "toughness": "3"
   },
@@ -1588,7 +1588,7 @@
     "layout": "normal",
     "type_line": "Legendary Creature — Squirrel Soldier",
     "mana_cost": "{2}{B}{G}",
-    "oracle_text": "When Euru enters, you may forage. When you do, conjure a card named Chitterspitter onto the battlefield.\nWhenever one or more Squirrels you control deal combat damage to a player, you may sacrifice a token. If you do, put an acorn counter on each permanent you control named Chitterspitter.",
+    "oracle_text": "When Euru enters, you may forage. When you do, conjure a card named Chitterspitter onto the battlefield. (To forage, exile three cards from your graveyard or sacrifice a Food.)\nWhenever one or more Squirrels you control deal combat damage to a player, you may sacrifice a token. If you do, put an acorn counter on each permanent you control named Chitterspitter.",
     "power": "3",
     "toughness": "3"
   },
@@ -1631,7 +1631,7 @@
     "layout": "normal",
     "type_line": "Creature — Shapeshifter",
     "mana_cost": "{3}",
-    "oracle_text": "Changeling\nWhen this creature enters, seek a creature card of the most prevalent creature type in your library.",
+    "oracle_text": "Changeling\nWhen this creature enters, seek a creature card of the most prevalent creature type in your library. (To seek a card, put one at random from your library into your hand.)",
     "power": "2",
     "toughness": "2"
   },
@@ -1754,7 +1754,7 @@
     "layout": "normal",
     "type_line": "Artifact Creature — Equipment Phoenix",
     "mana_cost": "{1}{R}{R}",
-    "oracle_text": "Flying\nEquipped creature has flying.\nWhenever this creature or equipped creature dies, it perpetually gains \"When an equipped creature you control deals combat damage to a player or planeswalker, return this card from your graveyard to the battlefield tapped.\"\nReconfigure {R}",
+    "oracle_text": "Flying\nEquipped creature has flying.\nWhenever this creature or equipped creature dies, it perpetually gains \"When an equipped creature you control deals combat damage to a player or planeswalker, return this card from your graveyard to the battlefield tapped.\"\nReconfigure {R} ({R}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
     "power": "2",
     "toughness": "2"
   },
@@ -1778,7 +1778,7 @@
     "layout": "normal",
     "type_line": "Artifact Creature — Equipment Insect",
     "mana_cost": "{1}{R}",
-    "oracle_text": "First strike\nEquipped creature has first strike.\nAt the beginning of your upkeep, a random artifact card in your hand perpetually gains \"This spell costs {1} less to cast.\"\nReconfigure {R}",
+    "oracle_text": "First strike\nEquipped creature has first strike.\nAt the beginning of your upkeep, a random artifact card in your hand perpetually gains \"This spell costs {1} less to cast.\"\nReconfigure {R} ({R}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
     "power": "2",
     "toughness": "2"
   },
@@ -1999,7 +1999,7 @@
     "layout": "normal",
     "type_line": "Creature — Elemental Shaman",
     "mana_cost": "{1}{R}",
-    "oracle_text": "Double team\n{1}{R}: Creatures you control named Genasi Rabble-Rouser get +1/+0 until end of turn.",
+    "oracle_text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\n{1}{R}: Creatures you control named Genasi Rabble-Rouser get +1/+0 until end of turn.",
     "power": "1",
     "toughness": "3"
   },
@@ -2026,7 +2026,7 @@
     "layout": "normal",
     "type_line": "Creature — Insect",
     "mana_cost": "{2}{R}",
-    "oracle_text": "Menace\nDouble team",
+    "oracle_text": "Menace\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
     "power": "2",
     "toughness": "2"
   },
@@ -2634,7 +2634,7 @@
     "layout": "normal",
     "type_line": "Artifact Creature — Equipment Insect",
     "mana_cost": "{W}",
-    "oracle_text": "Equipped creature gets +1/+1.\nWhenever this Equipment becomes attached to a creature, create a token that's a copy of this Equipment, except it doesn't have this ability. This ability triggers only once each turn.\nReconfigure {2}",
+    "oracle_text": "Equipped creature gets +1/+1.\nWhenever this Equipment becomes attached to a creature, create a token that's a copy of this Equipment, except it doesn't have this ability. This ability triggers only once each turn.\nReconfigure {2} ({2}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
     "power": "1",
     "toughness": "1"
   },
@@ -2848,7 +2848,7 @@
     "layout": "normal",
     "type_line": "Creature — Snake Ninja",
     "mana_cost": "{2}{G}",
-    "oracle_text": "Ninjutsu {1}{G}\nWhenever this creature deals combat damage to a player, choose land or nonland. Seek a permanent card of the chosen kind.",
+    "oracle_text": "Ninjutsu {1}{G} ({1}{G}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)\nWhenever this creature deals combat damage to a player, choose land or nonland. Seek a permanent card of the chosen kind.",
     "power": "3",
     "toughness": "3"
   },
@@ -3229,7 +3229,7 @@
     "layout": "normal",
     "type_line": "Creature — Lizard",
     "mana_cost": "{3}{U}",
-    "oracle_text": "Double team\nWhen this creature enters, scry 2.",
+    "oracle_text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhen this creature enters, scry 2.",
     "power": "2",
     "toughness": "4"
   },
@@ -3384,7 +3384,7 @@
     "layout": "normal",
     "type_line": "Creature — Wolf",
     "mana_cost": "{3}{G}",
-    "oracle_text": "Trample, Haste\nThis creature enters with X +1/+1 counters on it, where X is the number of turns you've begun since it was foretold.\nForetell {4}{G}{G}",
+    "oracle_text": "Trample, Haste\nThis creature enters with X +1/+1 counters on it, where X is the number of turns you've begun since it was foretold.\nForetell {4}{G}{G} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
     "power": "4",
     "toughness": "4"
   },
@@ -3452,7 +3452,7 @@
     "layout": "normal",
     "type_line": "Creature — Demon",
     "mana_cost": "{2}{B}",
-    "oracle_text": "When this creature dies, each player seeks a nonland card with mana value 2 or less.",
+    "oracle_text": "When this creature dies, each player seeks a nonland card with mana value 2 or less. (To seek a card, put one at random from your library into your hand.)",
     "power": "4",
     "toughness": "3"
   },
@@ -3625,7 +3625,7 @@
     "layout": "normal",
     "type_line": "Creature — Dwarf Cleric",
     "mana_cost": "{3}{W}",
-    "oracle_text": "Double team\nWhenever this creature attacks, tap target creature defending player controls.",
+    "oracle_text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhenever this creature attacks, tap target creature defending player controls.",
     "power": "2",
     "toughness": "3"
   },
@@ -4346,7 +4346,7 @@
         "name": "Rahilda, Wanted Cutthroat",
         "type_line": "Legendary Creature — Human Werewolf",
         "mana_cost": "{1}{R}",
-        "oracle_text": "First strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nDaybound",
+        "oracle_text": "First strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nDaybound (If a player casts no spells during their own turn, it becomes night next turn.)",
         "power": "2",
         "toughness": "2"
       },
@@ -4356,7 +4356,7 @@
         "color_indicator": [
           "R"
         ],
-        "oracle_text": "Double strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nNightbound",
+        "oracle_text": "Double strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nNightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)",
         "power": "2",
         "toughness": "2"
       }
@@ -4376,7 +4376,7 @@
     "layout": "normal",
     "type_line": "Creature — Cat Ranger",
     "mana_cost": "{4}{W}{W}",
-    "oracle_text": "Flying\nDouble team",
+    "oracle_text": "Flying\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
     "power": "3",
     "toughness": "4"
   },
@@ -4582,7 +4582,7 @@
     "layout": "normal",
     "type_line": "Creature — Lizard Warrior",
     "mana_cost": "{B}{R}",
-    "oracle_text": "Menace\nWhen this creature enters, choose a creature card in your hand without blitz. It perpetually gains blitz. The blitz cost is equal to its mana cost.\nBlitz {B}{R}",
+    "oracle_text": "Menace\nWhen this creature enters, choose a creature card in your hand without blitz. It perpetually gains blitz. The blitz cost is equal to its mana cost.\nBlitz {B}{R} (If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.)",
     "power": "3",
     "toughness": "1"
   },
@@ -4952,7 +4952,7 @@
     "layout": "normal",
     "type_line": "Artifact Creature — Equipment Shapeshifter",
     "mana_cost": "{2}{U}",
-    "oracle_text": "Whenever this creature or equipped creature deals combat damage to a player, if it's not a token, conjure a duplicate of it into your hand.\nReconfigure {1}",
+    "oracle_text": "Whenever this creature or equipped creature deals combat damage to a player, if it's not a token, conjure a duplicate of it into your hand.\nReconfigure {1} ({1}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
     "power": "3",
     "toughness": "2"
   },
@@ -5029,7 +5029,7 @@
     "layout": "normal",
     "type_line": "Sorcery",
     "mana_cost": "{1}{B}",
-    "oracle_text": "Casualty 1\nTarget creature an opponent controls perpetually gets -0/-3."
+    "oracle_text": "Casualty 1 (As you cast this spell, you may sacrifice a creature with power 1 or greater. When you do, copy this spell and you may choose a new target for the copy.)\nTarget creature an opponent controls perpetually gets -0/-3."
   },
   "Shellfish Scholar": {
     "name": "Shellfish Scholar",
@@ -5292,7 +5292,7 @@
     "layout": "normal",
     "type_line": "Creature — Human Soldier",
     "mana_cost": "{1}{W}",
-    "oracle_text": "Double team",
+    "oracle_text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
     "power": "2",
     "toughness": "1"
   },
@@ -5383,7 +5383,7 @@
     "layout": "normal",
     "type_line": "Creature — Rhino Warrior",
     "mana_cost": "{G}{W}{U}",
-    "oracle_text": "When this creature enters, you may choose a creature card in your hand. If you do, it perpetually gains \"This creature enters with an additional shield counter on it.\" Otherwise, put a shield counter on this creature.\nAt the beginning of each combat, this creature gets +1/+1 until end of turn for each shield counter among other creatures you control.",
+    "oracle_text": "When this creature enters, you may choose a creature card in your hand. If you do, it perpetually gains \"This creature enters with an additional shield counter on it.\" Otherwise, put a shield counter on this creature. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)\nAt the beginning of each combat, this creature gets +1/+1 until end of turn for each shield counter among other creatures you control.",
     "power": "3",
     "toughness": "3"
   },
@@ -5429,7 +5429,7 @@
     "layout": "normal",
     "type_line": "Creature — Vampire Assassin",
     "mana_cost": "{U}{B}{R}",
-    "oracle_text": "When this creature enters, choose an instant or sorcery card in your hand. It perpetually gains casualty 2.",
+    "oracle_text": "When this creature enters, choose an instant or sorcery card in your hand. It perpetually gains casualty 2. (As you cast this spell, you may sacrifice a creature with power 2 or greater. When you do, copy this spell and you may choose a new target for the copy.)",
     "power": "3",
     "toughness": "3"
   },
@@ -5690,7 +5690,7 @@
     "layout": "normal",
     "type_line": "Enchantment",
     "mana_cost": "{4}{W}{W}",
-    "oracle_text": "When this enchantment enters, nontoken creatures you control perpetually gain double team.\nWhenever you cast a creature spell, it perpetually gains double team."
+    "oracle_text": "When this enchantment enters, nontoken creatures you control perpetually gain double team. (When a creature with double team attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhenever you cast a creature spell, it perpetually gains double team."
   },
   "Sylvan Smite": {
     "name": "Sylvan Smite",
@@ -6007,7 +6007,7 @@
     "layout": "normal",
     "type_line": "Creature — Tiefling Peasant",
     "mana_cost": "{R}",
-    "oracle_text": "Double team\nOther Demons, Devils, Imps, and Tieflings you control get +1/+0.",
+    "oracle_text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nOther Demons, Devils, Imps, and Tieflings you control get +1/+0.",
     "power": "1",
     "toughness": "1"
   },
@@ -6132,7 +6132,7 @@
     "layout": "normal",
     "type_line": "Legendary Creature — Dinosaur Berserker",
     "mana_cost": "{R}{W}{B}",
-    "oracle_text": "Double strike\nStart your engines!\nWhenever Tsagan attacks, creatures you control get +1/+0 until end of turn for each creature you control with first strike or double strike.\nMax speed — Tsagan has deathtouch and other creatures you control have first strike.",
+    "oracle_text": "Double strike\nStart your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)\nWhenever Tsagan attacks, creatures you control get +1/+0 until end of turn for each creature you control with first strike or double strike.\nMax speed — Tsagan has deathtouch and other creatures you control have first strike.",
     "power": "1",
     "toughness": "4"
   },
@@ -6579,7 +6579,7 @@
     "layout": "normal",
     "type_line": "Creature — Dragon Warrior",
     "mana_cost": "{4}{R}",
-    "oracle_text": "Haste\nDouble team",
+    "oracle_text": "Haste\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
     "power": "4",
     "toughness": "2"
   },

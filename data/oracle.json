@@ -66,20 +66,6 @@
     ]
   },
   {
-    "name": "\"The Ignoble Serpent\"",
-    "layout": "single",
-    "cards": [
-      {
-        "name": "\"The Ignoble Serpent\"",
-        "manaCost": "{5}{B}{G}{U}",
-        "type": "Legendary Creature — Serpent Noble",
-        "text": "At the beginning of your first upkeep, if \"The Ignoble Serpent\" is in your command zone, mill four cards.\nAt the beginning of your end step, return target sea monster creature card from your graveyard to the battlefield. (Krakens, Leviathans, Octopuses, Serpents, and Whales are sea monsters.)",
-        "power": "7",
-        "toughness": "9"
-      }
-    ]
-  },
-  {
     "name": "\"Zekes, Acid Rock Fan\"",
     "layout": "single",
     "cards": [
@@ -14582,7 +14568,7 @@
         "name": "Antique Collector",
         "manaCost": "{1}{G}",
         "type": "Creature — Human Rogue",
-        "text": "This creature can't be blocked by creatures with power 2 or less.\nWhen this creature enters, creatures you control perpetually gain \"When this creature dies, you may shuffle it into its owner's library if it's in your graveyard. If you do, investigate.\"",
+        "text": "This creature can't be blocked by creatures with power 2 or less.\nWhen this creature enters, creatures you control perpetually gain \"When this creature dies, you may shuffle it into its owner's library if it's in your graveyard. If you do, investigate.\" (Create a colorless Clue artifact token with \"{2}, Sacrifice this artifact: Draw a card.\")",
         "power": "2",
         "toughness": "2"
       }
@@ -20499,7 +20485,7 @@
         "name": "Artillery Enthusiast",
         "manaCost": "{R}",
         "type": "Creature — Goblin Artificer",
-        "text": "Modified creatures you control have menace.\nWhen this creature enters, you may discard a card. If you do, seek a card with mana value equal to that card's mana value.",
+        "text": "Modified creatures you control have menace. (Equipment, Auras you control, and counters are modifications.)\nWhen this creature enters, you may discard a card. If you do, seek a card with mana value equal to that card's mana value. (To seek a card, put one at random from your library into your hand.)",
         "power": "1",
         "toughness": "2"
       }
@@ -47211,7 +47197,7 @@
         "name": "Bounty of the Deep",
         "manaCost": "{2}{U}",
         "type": "Sorcery",
-        "text": "If you have no land cards in your hand, seek a land card and a nonland card. Otherwise, seek two nonland cards."
+        "text": "If you have no land cards in your hand, seek a land card and a nonland card. Otherwise, seek two nonland cards. (To seek a card, put one at random from your library into your hand.)"
       }
     ]
   },
@@ -50750,7 +50736,7 @@
         "name": "Brokers' Safeguard",
         "manaCost": "{W}{U}",
         "type": "Instant",
-        "text": "Exile target nonartifact creature you control. It perpetually gains \"This creature enters with an additional shield counter on it.\" Then return that card to the battlefield under its owner's control."
+        "text": "Exile target nonartifact creature you control. It perpetually gains \"This creature enters with an additional shield counter on it.\" Then return that card to the battlefield under its owner's control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)"
       }
     ]
   },
@@ -81254,7 +81240,7 @@
         "name": "Critter, Behind the Camera",
         "manaCost": "{G}{U}{R}",
         "type": "Legendary Creature — Critter",
-        "text": "When Critter enters, ereate an Equipment token named Camera with \"Whenever equipped creature attacks, surveil 1\" and equip {1}. Attach it to Critter.\nWhenever an equipped creature you control deals combat damage to a player, exile target card from that player's graveyard with a recording counter on it.\n{T}, Sacrifice an Equipment: You may cast a card from exile with a recording counter on it without paying its mana cost.",
+        "text": "When Critter enters, create an Equipment token named Camera with \"Whenever equipped creature attacks, surveil 1\" and equip {1}. Attach it to Critter.\nWhenever an equipped creature you control deals combat damage to a player, exile target card from that player's graveyard with a recording counter on it.\n{T}, Sacrifice an Equipment: You may cast a card from exile with a recording counter on it without paying its mana cost.",
         "power": "2",
         "toughness": "2"
       }
@@ -101929,7 +101915,7 @@
         "name": "Diviner of Fates",
         "manaCost": "{W}{U}{B}",
         "type": "Creature — Octopus Wizard",
-        "text": "When this creature enters, it connives.\nWhenever you discard one or more cards, seek a card that shares a card type with one of the discarded cards. This ability triggers only once each turn.",
+        "text": "When this creature enters, it connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)\nWhenever you discard one or more cards, seek a card that shares a card type with one of the discarded cards. This ability triggers only once each turn.",
         "power": "2",
         "toughness": "3"
       }
@@ -114134,7 +114120,7 @@
         "name": "Effluence Devourer",
         "manaCost": "{B}{R}{G}",
         "type": "Creature — Crocodile",
-        "text": "Whenever you sacrifice this creature or another creature, it perpetually gains \"{2}, Exile this card from your graveyard: Create an X/X green Ooze creature token, where X is this card's power. Activate only as a sorcery.\"\nBlitz {B}{R}{G}",
+        "text": "Whenever you sacrifice this creature or another creature, it perpetually gains \"{2}, Exile this card from your graveyard: Create an X/X green Ooze creature token, where X is this card's power. Activate only as a sorcery.\"\nBlitz {B}{R}{G} (If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.)",
         "power": "4",
         "toughness": "3"
       }
@@ -124815,7 +124801,7 @@
         "name": "Euru, Acorn Scrounger",
         "manaCost": "{2}{B}{G}",
         "type": "Legendary Creature — Squirrel Soldier",
-        "text": "When Euru enters, you may forage. When you do, conjure a card named Chitterspitter onto the battlefield.\nWhenever one or more Squirrels you control deal combat damage to a player, you may sacrifice a token. If you do, put an acorn counter on each permanent you control named Chitterspitter.",
+        "text": "When Euru enters, you may forage. When you do, conjure a card named Chitterspitter onto the battlefield. (To forage, exile three cards from your graveyard or sacrifice a Food.)\nWhenever one or more Squirrels you control deal combat damage to a player, you may sacrifice a token. If you do, put an acorn counter on each permanent you control named Chitterspitter.",
         "power": "3",
         "toughness": "3"
       }
@@ -128703,7 +128689,7 @@
         "name": "Faceless Agent",
         "manaCost": "{3}",
         "type": "Creature — Shapeshifter",
-        "text": "Changeling\nWhen this creature enters, seek a creature card of the most prevalent creature type in your library.",
+        "text": "Changeling\nWhen this creature enters, seek a creature card of the most prevalent creature type in your library. (To seek a card, put one at random from your library into your hand.)",
         "power": "2",
         "toughness": "2"
       }
@@ -143705,7 +143691,7 @@
         "name": "Forgeborn Phoenix",
         "manaCost": "{1}{R}{R}",
         "type": "Artifact Creature — Equipment Phoenix",
-        "text": "Flying\nEquipped creature has flying.\nWhenever this creature or equipped creature dies, it perpetually gains \"When an equipped creature you control deals combat damage to a player or planeswalker, return this card from your graveyard to the battlefield tapped.\"\nReconfigure {R}",
+        "text": "Flying\nEquipped creature has flying.\nWhenever this creature or equipped creature dies, it perpetually gains \"When an equipped creature you control deals combat damage to a player or planeswalker, return this card from your graveyard to the battlefield tapped.\"\nReconfigure {R} ({R}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
         "power": "2",
         "toughness": "2"
       }
@@ -144841,7 +144827,7 @@
         "name": "Foundry Beetle",
         "manaCost": "{1}{R}",
         "type": "Artifact Creature — Equipment Insect",
-        "text": "First strike\nEquipped creature has first strike.\nAt the beginning of your upkeep, a random artifact card in your hand perpetually gains \"This spell costs {1} less to cast.\"\nReconfigure {R}",
+        "text": "First strike\nEquipped creature has first strike.\nAt the beginning of your upkeep, a random artifact card in your hand perpetually gains \"This spell costs {1} less to cast.\"\nReconfigure {R} ({R}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
         "power": "2",
         "toughness": "2"
       }
@@ -152589,7 +152575,7 @@
         "name": "Genasi Rabble-Rouser",
         "manaCost": "{1}{R}",
         "type": "Creature — Elemental Shaman",
-        "text": "Double team\n{1}{R}: Creatures you control named Genasi Rabble-Rouser get +1/+0 until end of turn.",
+        "text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\n{1}{R}: Creatures you control named Genasi Rabble-Rouser get +1/+0 until end of turn.",
         "power": "1",
         "toughness": "3"
       }
@@ -155443,7 +155429,7 @@
         "name": "Giant Fire Beetles",
         "manaCost": "{2}{R}",
         "type": "Creature — Insect",
-        "text": "Menace\nDouble team",
+        "text": "Menace\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
         "power": "2",
         "toughness": "2"
       }
@@ -194904,7 +194890,7 @@
         "name": "Inchblade Companion",
         "manaCost": "{W}",
         "type": "Artifact Creature — Equipment Insect",
-        "text": "Equipped creature gets +1/+1.\nWhenever this Equipment becomes attached to a creature, create a token that's a copy of this Equipment, except it doesn't have this ability. This ability triggers only once each turn.\nReconfigure {2}",
+        "text": "Equipped creature gets +1/+1.\nWhenever this Equipment becomes attached to a creature, create a token that's a copy of this Equipment, except it doesn't have this ability. This ability triggers only once each turn.\nReconfigure {2} ({2}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
         "power": "1",
         "toughness": "1"
       }
@@ -208143,7 +208129,7 @@
         "name": "Jukai Liberator",
         "manaCost": "{2}{G}",
         "type": "Creature — Snake Ninja",
-        "text": "Ninjutsu {1}{G}\nWhenever this creature deals combat damage to a player, choose land or nonland. Seek a permanent card of the chosen kind.",
+        "text": "Ninjutsu {1}{G} ({1}{G}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)\nWhenever this creature deals combat damage to a player, choose land or nonland. Seek a permanent card of the chosen kind.",
         "power": "3",
         "toughness": "3"
       }
@@ -231203,7 +231189,7 @@
         "name": "Lizardfolk Librarians",
         "manaCost": "{3}{U}",
         "type": "Creature — Lizard",
-        "text": "Double team\nWhen this creature enters, scry 2.",
+        "text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhen this creature enters, scry 2.",
         "power": "2",
         "toughness": "4"
       }
@@ -235990,7 +235976,7 @@
         "name": "Lupine Harbingers",
         "manaCost": "{3}{G}",
         "type": "Creature — Wolf",
-        "text": "Trample, Haste\nThis creature enters with X +1/+1 counters on it, where X is the number of turns you've begun since it was foretold.\nForetell {4}{G}{G}",
+        "text": "Trample, Haste\nThis creature enters with X +1/+1 counters on it, where X is the number of turns you've begun since it was foretold.\nForetell {4}{G}{G} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
         "power": "4",
         "toughness": "4"
       }
@@ -241380,7 +241366,7 @@
         "name": "Manor Guardian",
         "manaCost": "{2}{B}",
         "type": "Creature — Demon",
-        "text": "When this creature dies, each player seeks a nonland card with mana value 2 or less.",
+        "text": "When this creature dies, each player seeks a nonland card with mana value 2 or less. (To seek a card, put one at random from your library into your hand.)",
         "power": "4",
         "toughness": "3"
       }
@@ -258787,7 +258773,7 @@
         "name": "Moradin's Disciples",
         "manaCost": "{3}{W}",
         "type": "Creature — Dwarf Cleric",
-        "text": "Double team\nWhenever this creature attacks, tap target creature defending player controls.",
+        "text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhenever this creature attacks, tap target creature defending player controls.",
         "power": "2",
         "toughness": "3"
       }
@@ -309031,14 +309017,14 @@
         "name": "Rahilda, Wanted Cutthroat",
         "manaCost": "{1}{R}",
         "type": "Legendary Creature — Human Werewolf",
-        "text": "First strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nDaybound",
+        "text": "First strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nDaybound (If a player casts no spells during their own turn, it becomes night next turn.)",
         "power": "2",
         "toughness": "2"
       },
       {
         "name": "Rahilda, Feral Outlaw",
         "type": "Legendary Creature — Werewolf",
-        "text": "Double strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nNightbound",
+        "text": "Double strike\nWhenever Rahilda deals combat damage to a player, exile a nonland card from their library at random. During any turn you attacked with a Wolf or Werewolf, you may cast that card and mana of any type can be spent to cast it.\nNightbound (If a player casts at least two spells during their own turn, it becomes day next turn.)",
         "power": "2",
         "toughness": "2",
         "colorIndicator": "R"
@@ -311297,7 +311283,7 @@
         "name": "Ranger Squadron",
         "manaCost": "{4}{W}{W}",
         "type": "Creature — Cat Ranger",
-        "text": "Flying\nDouble team",
+        "text": "Flying\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
         "power": "3",
         "toughness": "4"
       }
@@ -326195,7 +326181,7 @@
         "name": "Riveteers Provocateur",
         "manaCost": "{B}{R}",
         "type": "Creature — Lizard Warrior",
-        "text": "Menace\nWhen this creature enters, choose a creature card in your hand without blitz. It perpetually gains blitz. The blitz cost is equal to its mana cost.\nBlitz {B}{R}",
+        "text": "Menace\nWhen this creature enters, choose a creature card in your hand without blitz. It perpetually gains blitz. The blitz cost is equal to its mana cost.\nBlitz {B}{R} (If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.)",
         "power": "3",
         "toughness": "1"
       }
@@ -346464,7 +346450,7 @@
         "name": "Semblance Scanner",
         "manaCost": "{2}{U}",
         "type": "Artifact Creature — Equipment Shapeshifter",
-        "text": "Whenever this creature or equipped creature deals combat damage to a player, if it's not a token, conjure a duplicate of it into your hand.\nReconfigure {1}",
+        "text": "Whenever this creature or equipped creature deals combat damage to a player, if it's not a token, conjure a duplicate of it into your hand.\nReconfigure {1} ({1}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
         "power": "3",
         "toughness": "2"
       }
@@ -351144,7 +351130,7 @@
         "name": "Shattering Finale",
         "manaCost": "{1}{B}",
         "type": "Sorcery",
-        "text": "Casualty 1\nTarget creature an opponent controls perpetually gets -0/-3."
+        "text": "Casualty 1 (As you cast this spell, you may sacrifice a creature with power 1 or greater. When you do, copy this spell and you may choose a new target for the copy.)\nTarget creature an opponent controls perpetually gets -0/-3."
       }
     ]
   },
@@ -367115,7 +367101,7 @@
         "name": "Soldiers of the Watch",
         "manaCost": "{1}{W}",
         "type": "Creature — Human Soldier",
-        "text": "Double team",
+        "text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
         "power": "2",
         "toughness": "1"
       }
@@ -370637,7 +370623,7 @@
         "name": "Spara's Bodyguard",
         "manaCost": "{G}{W}{U}",
         "type": "Creature — Rhino Warrior",
-        "text": "When this creature enters, you may choose a creature card in your hand. If you do, it perpetually gains \"This creature enters with an additional shield counter on it.\" Otherwise, put a shield counter on this creature.\nAt the beginning of each combat, this creature gets +1/+1 until end of turn for each shield counter among other creatures you control.",
+        "text": "When this creature enters, you may choose a creature card in your hand. If you do, it perpetually gains \"This creature enters with an additional shield counter on it.\" Otherwise, put a shield counter on this creature. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)\nAt the beginning of each combat, this creature gets +1/+1 until end of turn for each shield counter among other creatures you control.",
         "power": "3",
         "toughness": "3"
       }
@@ -372454,7 +372440,7 @@
         "name": "Spelldrain Assassin",
         "manaCost": "{U}{B}{R}",
         "type": "Creature — Vampire Assassin",
-        "text": "When this creature enters, choose an instant or sorcery card in your hand. It perpetually gains casualty 2.",
+        "text": "When this creature enters, choose an instant or sorcery card in your hand. It perpetually gains casualty 2. (As you cast this spell, you may sacrifice a creature with power 2 or greater. When you do, copy this spell and you may choose a new target for the copy.)",
         "power": "3",
         "toughness": "3"
       }
@@ -393131,7 +393117,7 @@
         "name": "Sworn to the Legion",
         "manaCost": "{4}{W}{W}",
         "type": "Enchantment",
-        "text": "When this enchantment enters, nontoken creatures you control perpetually gain double team.\nWhenever you cast a creature spell, it perpetually gains double team."
+        "text": "When this enchantment enters, nontoken creatures you control perpetually gain double team. (When a creature with double team attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nWhenever you cast a creature spell, it perpetually gains double team."
       }
     ]
   },
@@ -408679,6 +408665,20 @@
     ]
   },
   {
+    "name": "The Noble Serpent",
+    "layout": "single",
+    "cards": [
+      {
+        "name": "The Noble Serpent",
+        "manaCost": "{5}{B}{G}{U}",
+        "type": "Legendary Creature — Serpent Noble",
+        "text": "At the beginning of your first upkeep, if \"The Ignoble Serpent\" is in your command zone, mill four cards.\nAt the beginning of your end step, return target sea monster creature card from your graveyard to the battlefield. (Krakens, Leviathans, Octopuses, Serpents, and Whales are sea monsters.)",
+        "power": "7",
+        "toughness": "9"
+      }
+    ]
+  },
+  {
     "name": "The Notary Hobbits",
     "layout": "single",
     "cards": [
@@ -416978,7 +416978,7 @@
         "name": "Tiefling Outcasts",
         "manaCost": "{R}",
         "type": "Creature — Tiefling Peasant",
-        "text": "Double team\nOther Demons, Devils, Imps, and Tieflings you control get +1/+0.",
+        "text": "Double team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)\nOther Demons, Devils, Imps, and Tieflings you control get +1/+0.",
         "power": "1",
         "toughness": "1"
       }
@@ -426841,7 +426841,7 @@
         "name": "Tsagan, Raider Warlord",
         "manaCost": "{R}{W}{B}",
         "type": "Legendary Creature — Dinosaur Berserker",
-        "text": "Double strike\nStart your engines!\nWhenever Tsagan attacks, creatures you control get +1/+0 until end of turn for each creature you control with first strike or double strike.\nMax speed — Tsagan has deathtouch and other creatures you control have first strike.",
+        "text": "Double strike\nStart your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)\nWhenever Tsagan attacks, creatures you control get +1/+0 until end of turn for each creature you control with first strike or double strike.\nMax speed — Tsagan has deathtouch and other creatures you control have first strike.",
         "power": "1",
         "toughness": "4"
       }
@@ -452083,7 +452083,7 @@
         "name": "Warriors of Tiamat",
         "manaCost": "{4}{R}",
         "type": "Creature — Dragon Warrior",
-        "text": "Haste\nDouble team",
+        "text": "Haste\nDouble team (When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.)",
         "power": "4",
         "toughness": "2"
       }
